@@ -8,10 +8,10 @@ I purchased a $4.00 light saber which originally lit up and made a noise, and ma
 The main component of the light saber is the accelerometer and speaker. When the sword is swung, either up, down, left, or right, the device will make a different sound effect. I used the speaker that came with the device and rewired it to connect to my arduino to produce the sound. In order to determine which direction the sword was swung based off the acceleration values first required a lot of sampling. Everything would be hooked up and the sword would be swung multiple times in a direction and based off the change in values you could determine the thresholds to be set. These thresholds are the limits of acceleration in certain directions, if passed, will tell the program it should play a sound effect. For example, an increase in acceleration in the y-axis and a decrease in the z-axis past a certain point meant the sword was swung upward. These threshold were found an recorded for all four directions then added to if statements for playing the sounds.
 
 The sounds themselves were created through help of the pitches file provided through arduino. I created four different sound effects as shown here:
-`int melodyUp[] = {NOTE_C5, NOTE_D5, NOTE_E5, NOTE_F5, NOTE_G5};`
-`int melodyDown[] = {NOTE_G5, NOTE_F5, NOTE_E5, NOTE_D5, NOTE_C5};`
-`int melodyRight[] = {NOTE_C6, NOTE_C6, NOTE_C6, NOTE_C6, NOTE_C6};`
-`int melodyLeft[] = {NOTE_C4, NOTE_C4, NOTE_C4, NOTE_C4, NOTE_C4}; `
+`int melodyUp[] = {NOTE_C5, NOTE_D5, NOTE_E5, NOTE_F5, NOTE_G5};
+int melodyDown[] = {NOTE_G5, NOTE_F5, NOTE_E5, NOTE_D5, NOTE_C5};
+int melodyRight[] = {NOTE_C6, NOTE_C6, NOTE_C6, NOTE_C6, NOTE_C6};
+int melodyLeft[] = {NOTE_C4, NOTE_C4, NOTE_C4, NOTE_C4, NOTE_C4}; `
 
 
 ##Added Value

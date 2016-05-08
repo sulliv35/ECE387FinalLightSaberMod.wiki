@@ -3,6 +3,7 @@
 ![alt tag](https://github.com/sulliv35/ECE387FinalLightSaberMod/blob/master/Images/allComponentsWiredandHidden.jpg)
 ![alt tag](https://github.com/sulliv35/ECE387FinalLightSaberMod/blob/master/Images/allComponentWired.jpg)
 ![alt tag](https://github.com/sulliv35/ECE387FinalLightSaberMod/blob/master/Images/accelerometerWired.jpg)
+![alt tag](https://github.com/sulliv35/ECE387FinalLightSaberMod/blob/master/Images/LightSaberModAccelScehmatic.png)
 
 ##How It Works
 

@@ -1,6 +1,8 @@
 ##Introduction
 
-![alt tag](https://github.com/Rivath/Final-Group-Project/blob/master/ECE387GroupProjectDesign2.png)
+![alt tag](https://github.com/sulliv35/ECE387FinalLightSaberMod/blob/master/Images/allComponentsWiredandHidden.jpg)
+![alt tag](https://github.com/sulliv35/ECE387FinalLightSaberMod/blob/master/Images/allComponentWired.jpg)
+![alt tag](https://github.com/sulliv35/ECE387FinalLightSaberMod/blob/master/Images/accelerometerWired.jpg)
 
 ##How It Works
 

@@ -4,8 +4,11 @@ I purchased a $4.00 light saber which originally lit up and made a noise, and ma
 ![alt tag](https://github.com/sulliv35/ECE387FinalLightSaberMod/blob/master/Images/allComponentsWiredandHidden.jpg)
 (completed project)
 
+![alt tag](https://github.com/sulliv35/ECE387FinalLightSaberMod/blob/master/Images/accelerometerWired.jpg)
+(accelerometer connected)
+
 ##How It Works
-The main component of the light saber is the accelerometer and speaker. When the sword is swung, either up, down, left, or right, the device will make a different sound effect. I used the speaker that came with the device and rewired it to connect to my arduino to produce the sound. In order to determine which direction the sword was swung based off the acceleration values first required a lot of sampling. Everything would be hooked up and the sword would be swung multiple times in a direction and based off the change in values you could determine the thresholds to be set. These thresholds are the limits of acceleration in certain directions, if passed, will tell the program it should play a sound effect. For example, an increase in acceleration in the y-axis and a decrease in the z-axis past a certain point meant the sword was swung upward. These threshold were found an recorded for all four directions then added to if statements for playing the sounds. A schematic of this section is shown below:
+The main component of the light saber is the accelerometer and speaker. When the sword is swung, either up, down, left, or right, the device will make a different sound effect. I used the speaker that came with the device and rewired it to connect to my arduino to produce the sound. In order to determine which direction the sword was swung based off the acceleration values first required a lot of sampling. Everything would be hooked up and the sword would be swung multiple times in a direction and based off the change in values you could determine the thresholds to be set. These thresholds are the limits of acceleration in certain directions, if passed, will tell the program it should play a sound effect. For example, an increase in acceleration in the y-axis and a decrease in the z-axis past a certain point meant the sword was swung upward. These threshold were found an recorded for all four directions then added to if statements for playing the sounds. A schematic of this section and a picture of the accelerometer connected below:
 
 ![alt tag](https://github.com/sulliv35/ECE387FinalLightSaberMod/blob/master/Images/LightSaberModAccelScehmatic.png)
 
@@ -31,9 +34,3 @@ Below shows everything wired and uncovered so you can see how each component is 
 <a href="https://www.youtube.com/watch?v=FcAHiB_m230&feature=youtu.be
 " target="_blank"><img src="http://img.youtube.com/vi/FcAHiB_m230/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
-
-
-
-![alt tag](https://github.com/sulliv35/ECE387FinalLightSaberMod/blob/master/Images/accelerometerWired.jpg)
-
-

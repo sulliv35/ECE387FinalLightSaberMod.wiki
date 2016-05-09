@@ -1,5 +1,5 @@
 ##Introduction
-I purchased a $4.00 light saber which originally lit up and made a noise, and made a sound effect if it was hit against something hard. I modified the sound by replacing the clash sensor in it with my accelerometer. This allowed the sword to make noises when in was swung through help of the arduino. Additionally the noises it makes I changed over to my own sound effects. Finally, to add a simple cool feature to the sword, I added a dimmer switch to allow from dimmer of the 'blade' light. 
+I purchased a $4.00 light saber which originally lit up and made a noise, and made a sound effect if it was hit against something hard. I modified the sound by replacing the clash sensor in it with my accelerometer. This allowed the sword to make noises when in was swung through help of the arduino. Additionally the noises it makes I changed over to my own sound effects. Finally, to add a simple cool feature to the sword, I added a potentiometer to allow for dimming of the 'blade' light. 
 
 ![alt tag](https://github.com/sulliv35/ECE387FinalLightSaberMod/blob/master/Images/allComponentsWiredandHidden.jpg)
 (completed project)

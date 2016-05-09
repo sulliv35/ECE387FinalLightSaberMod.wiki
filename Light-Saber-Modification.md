@@ -18,7 +18,7 @@ These sound effect consisted of a tone the increased, a tone that decreased, a h
 
 The smaller modification made was to the brightness of the lights. The lights were allowed to be dimmed through use of a potentiometer. A potentiometer is a variable  resistor that has a knob in order to allow for easy adjustment. By hooking this up in series with the lights and the ground I was able to quickly give the device the dimming functionality. In order to attached the potentiometer the wire in the device had to be cut and the ends of that wire stripped and sottered. The wire comming from the lights was sottered the center pin of the potentiometer and the wire connected to ground was connected to the left pin.
 
-Below shows everything wired an uncovered so you can see how each component is connected.
+Below shows everything wired and uncovered so you can see how each component is connected.
 
 ![alt tag](https://github.com/sulliv35/ECE387FinalLightSaberMod/blob/master/Images/allComponentWired.jpg)
  
